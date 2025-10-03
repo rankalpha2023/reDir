@@ -323,6 +323,8 @@ func runApp() {
 		log.Fatal("消费者工人数必须大于0")
 	}
 	
+	cfg.ProducerWorkers = 1
+
 	// 确保源目录是绝对路径
 	absSourceDir, err := filepath.Abs(cfg.SourceDir)
 	if err != nil {
